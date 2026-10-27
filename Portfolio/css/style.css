@@ -812,3 +812,120 @@ footer {
     text-shadow: 0 0 15px var(--cyan);
     transform: translateY(-3px);
 }
+
+
+
+
+/* =========================
+   Q-J-R RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    nav ul {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero .container,
+    .about-content {
+        flex-direction: column;
+    }
+
+    .hero-text,
+    .hero-image,
+    .about-text,
+    .about-stats {
+        width: 100%;
+    }
+
+    .skills-grid,
+    .achievements-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-cards,
+    .projects-grid,
+    .contact-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    section {
+        padding: 70px 0;
+    }
+
+    header .container {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    nav ul {
+        justify-content: flex-start;
+        width: max-content;
+        padding-bottom: 4px;
+    }
+
+    .hire-btn {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding-top: 150px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero h2 {
+        font-size: 16px;
+    }
+
+    .photo-frame {
+        width: 260px;
+        height: 260px;
+    }
+
+    .section-title h2 {
+        font-size: 28px;
+    }
+
+    .about-cards,
+    .skills-grid,
+    .projects-grid,
+    .achievements-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .timeline-item,
+    .language-card,
+    .education-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+}
